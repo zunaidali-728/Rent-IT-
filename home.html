@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>RentIT - Your Home, Your Way</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- Interactive Cursor -->
+<div class="cursor"></div>
+<div class="cursor-follower"></div>
+
+<!-- Interactive Background -->
+<div class="interactive-bg">
+    <div class="bg-gradient"></div>
+    <div class="bg-shapes">
+        <div class="bg-shape shape-1"></div>
+        <div class="bg-shape shape-2"></div>
+        <div class="bg-shape shape-3"></div>
+        <div class="bg-shape shape-4"></div>
+        <div class="bg-shape shape-5"></div>
+    </div>
+
+    <div class="bg-particles">
+        <div class="particle p1"></div>
+        <div class="particle p2"></div>
+        <div class="particle p3"></div>
+        <div class="particle p4"></div>
+        <div class="particle p5"></div>
+        <div class="particle p6"></div>
+    </div>
+</div>
+
+<!-- Navigation -->
+<nav class="navbar">
+    <div class="logo-section">
+        <h2 class="nav-logo">Rent<span>IT</span></h2>
+    </div>
+    <div class="search-section">
+        <input class="searchBar" id="searchBar" placeholder="Search furniture, sofa, fridge, AC, table, wardrobe...">
+    </div>
+    <ul>
+        <li><a href="home.html" class="active">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="combos.html">Combos</a></li>
+        <li><a href="cart.html">Cart <span class="cart-count" id="navCartCount" style="display: none;">0</span></a></li>
+        <li><a href="profile.html">Profile</a></li>
+    </ul>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="hero-content">
+        <div class="hero-text">
+            <h1 class="hero-title">
+                <span class="rent">Rent</span>
+                <span class="it">IT</span>
+            </h1>
+            <div class="hero-features">
+                <div class="feature-badge">
+                    <span class="feature-icon">🚚</span>
+                    <span>Free Delivery</span>
+                </div>
+                <div class="feature-badge">
+                    <span class="feature-icon">🔧</span>
+                    <span>Easy Setup</span>
+                </div>
+                <div class="feature-badge">
+                    <span class="feature-icon">💰</span>
+                    <span>Flexible Plans</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-actions">
+            <button onclick="location.href='products.html'" class="hero-btn primary">
+                <span class="btn-text">Explore Collection</span>
+                <span class="btn-icon">🚀</span>
+                <div class="btn-glow"></div>
+            </button>
+            <button onclick="location.href='combos.html'" class="hero-btn secondary">
+                <span class="btn-text">View Combos</span>
+                <span class="btn-icon">🎯</span>
+            </button>
+        </div>
+
+        <div class="hero-stats">
+            <div class="stat-item">
+                <span class="stat-number">500+</span>
+                <span class="stat-label">Happy Customers</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">50+</span>
+                <span class="stat-label">Quality Products</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">24/7</span>
+                <span class="stat-label">Support</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="hero-visual">
+        <div class="hero-showcase">
+            <div class="showcase-item item-1">
+                <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7" alt="Modern Furniture">
+                <div class="item-overlay">
+                    <span class="item-price">₹399/mo</span>
+                </div>
+            </div>
+            <div class="showcase-item item-2">
+                <img src="https://images.unsplash.com/photo-1598300056393-4aac492f4344" alt="Comfort Sofa">
+                <div class="item-overlay">
+                    <span class="item-price">₹499/mo</span>
+                </div>
+            </div>
+            <div class="showcase-item item-3">
+                <img src="https://images.unsplash.com/photo-1580910051074-3eb694886505" alt="Refrigerator">
+                <div class="item-overlay">
+                    <span class="item-price">₹899/mo</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="scroll-indicator">
+        <div class="scroll-mouse">
+            <div class="scroll-wheel"></div>
+        </div>
+        <span>Scroll to explore</span>
+    </div>
+</section>
+
+<!-- Featured Categories -->
+<section class="categories-section">
+    <div class="container">
+        <div class="section-header">
+            <h2>Shop by Category</h2>
+            <p>Find exactly what you need for your perfect space</p>
+        </div>
+
+        <div class="categories-grid">
+            <div class="category-card" onclick="location.href='products.html'">
+                <div class="category-icon">🪑</div>
+                <h3>Furniture</h3>
+                <p>Chairs, tables, beds & more</p>
+                <div class="category-count">25+ items</div>
+            </div>
+
+            <div class="category-card" onclick="location.href='products.html'">
+                <div class="category-icon">🔌</div>
+                <h3>Appliances</h3>
+                <p>Fridges, ACs & kitchen essentials</p>
+                <div class="category-count">15+ items</div>
+            </div>
+
+            <div class="category-card" onclick="location.href='products.html'">
+                <div class="category-icon">📚</div>
+                <h3>Study & Office</h3>
+                <p>Desks, chairs & storage solutions</p>
+                <div class="category-count">12+ items</div>
+            </div>
+
+            <div class="category-card" onclick="location.href='combos.html'">
+                <div class="category-icon">🎯</div>
+                <h3>Combo Deals</h3>
+                <p>Save big with curated packages</p>
+                <div class="category-count">5+ combos</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Why Choose Us -->
+<section class="why-choose-section">
+    <div class="container">
+        <div class="section-header">
+            <h2>Why Choose RentIT?</h2>
+            <p>Experience the difference with our premium rental service</p>
+        </div>
+
+        <div class="benefits-grid">
+            <div class="benefit-card">
+                <div class="benefit-icon">💰</div>
+                <h3>Cost Effective</h3>
+                <p>Pay only for what you use. No huge upfront costs or long-term commitments.</p>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-icon">🔄</div>
+                <h3>Flexible Plans</h3>
+                <p>Change, upgrade, or cancel your rentals anytime. Complete flexibility.</p>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-icon">⭐</div>
+                <h3>Premium Quality</h3>
+                <p>All products are thoroughly inspected and maintained to the highest standards.</p>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-icon">🚚</div>
+                <h3>Free Delivery</h3>
+                <p>Complimentary delivery and setup service for all orders above ₹500.</p>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-icon">🔧</div>
+                <h3>Expert Support</h3>
+                <p>24/7 customer support and regular maintenance visits included.</p>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-icon">♻️</div>
+                <h3>Eco-Friendly</h3>
+                <p>Reduce waste by renting instead of buying. Help create a sustainable future.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Testimonials -->
+<section class="testimonials-section">
+    <div class="container">
+        <div class="section-header">
+            <h2>What Our Customers Say</h2>
+            <p>Join thousands of satisfied renters</p>
+        </div>
+
+        <div class="testimonials-slider">
+            <div class="testimonial-card active">
+                <div class="testimonial-content">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p>"RentIT made furnishing my apartment so easy! The quality is amazing and the monthly payments are very reasonable."</p>
+                </div>
+                <div class="testimonial-author">
+                    <div class="author-avatar">👩‍💼</div>
+                    <div class="author-info">
+                        <h4>Sarah Johnson</h4>
+                        <span>Working Professional</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="testimonial-content">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Perfect for students like me. Got a complete study setup for my dorm room. Delivery was free and super quick!"</p>
+                </div>
+                <div class="testimonial-author">
+                    <div class="author-avatar">👨‍🎓</div>
+                    <div class="author-info">
+                        <h4>Mike Chen</h4>
+                        <span>College Student</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="testimonial-content">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p>"The combo deals are fantastic! Saved so much money by renting a complete home setup. Highly recommended!"</p>
+                </div>
+                <div class="testimonial-author">
+                    <div class="author-avatar">👨‍👩‍👧</div>
+                    <div class="author-info">
+                        <h4>Family Rodriguez</h4>
+                        <span>Young Family</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="testimonial-nav">
+            <button class="nav-btn prev">‹</button>
+            <div class="nav-dots">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+            <button class="nav-btn next">›</button>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="cta-section">
+    <div class="container">
+        <div class="cta-content">
+            <h2>Ready to Transform Your Space?</h2>
+            <p>Join thousands of happy customers who trust RentIT for their furniture needs.</p>
+            <div class="cta-buttons">
+                <button onclick="location.href='products.html'" class="cta-btn primary">
+                    Start Renting Today
+                    <span class="btn-arrow">→</span>
+                </button>
+                <button onclick="location.href='combos.html'" class="cta-btn secondary">
+                    View Combo Deals
+                </button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <div class="container">
+    
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="combos.html">Combos</a></li>
+                    <li><a href="cart.html">Cart</a></li>
+                    <li><a href="profile.html">Profile</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Contact Info</h4>
+                <div class="contact-details">
+                    <p>📞 +91 98765 43210</p>
+                    <p>📧 support@rentit.com</p>
+                    <p>📍 123 RentIT Street, Furniture City</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 RentIT. All rights reserved by Nusrat Parween. Made with ❤️ for better living.</p>
+        </div>
+    </div>
+</footer>
+
+<script src="js/cart.js"></script>
+<script src="js/home.js"></script>
+
+</body>
+</html>

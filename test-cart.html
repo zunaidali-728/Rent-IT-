@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test Cart Items</title>
+</head>
+<body>
+    <h2>Test Cart Functionality</h2>
+    <button onclick="addSampleItems()">Add Sample Items to Cart</button>
+    <button onclick="clearCart()">Clear Cart</button>
+    <button onclick="viewCart()">View Cart</button>
+    <a href="cart.html">Go to Cart Page</a>
+
+    <script>
+        function addSampleItems() {
+            // Add some sample items
+            localStorage.setItem("cart", JSON.stringify([
+                {name: "Wooden Bed", price: 2500, quantity: 2, id: "1", addedAt: new Date().toISOString()},
+                {name: "Comfort Sofa", price: 3500, quantity: 1, id: "2", addedAt: new Date().toISOString()},
+                {name: "Refrigerator", price: 4500, quantity: 1, id: "3", addedAt: new Date().toISOString()}
+            ]));
+            alert("Sample items added to cart!");
+        }
+
+        function clearCart() {
+            localStorage.removeItem("cart");
+            alert("Cart cleared!");
+        }
+
+        function viewCart() {
+            const cart = JSON.parse(localStorage.getItem("cart") || "[]");
+            console.log("Current cart:", cart);
+            alert(`Cart has ${cart.length} items`);
+        }
+    </script>
+</body>
+</html>

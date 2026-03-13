@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Cart - RentIT</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<nav class="navbar">
+    <div class="logo-section">
+        <h2>RentIT</h2>
+    </div>
+    <div class="search-section">
+        <input class="searchBar" placeholder="Search furniture, sofa, fridge">
+    </div>
+    <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="combos.html">Combos</a></li>
+        <li><a href="cart.html">Cart <span class="cart-count" id="navCartCount" style="display: none;">0</span></a></li>
+        <li><a href="profile.html">Profile</a></li>
+    </ul>
+</nav>
+
+<div class="cart-container">
+    <div class="cart-header">
+        <h1 class="cart-title">
+            <span class="cart-icon">🛒</span>
+            Your Shopping Cart
+            <span class="item-count" id="itemCount">(0 items)</span>
+        </h1>
+        <p class="cart-subtitle">Review your rental items before checkout</p>
+    </div>
+
+    <div class="cart-content">
+        <div class="cart-items" id="cartItems">
+            <!-- Cart items will be dynamically added here -->
+        </div>
+
+        <div class="cart-empty" id="emptyCart" style="display: none;">
+            <div class="empty-cart-icon">🛒</div>
+            <h3>Your cart is empty</h3>
+            <p>Add some amazing furniture and appliances to get started!</p>
+            <a href="products.html" class="empty-cart-btn">
+                <span class="btn-icon">🛍️</span>
+                Start Shopping
+            </a>
+        </div>
+
+        <div class="cart-summary" id="cartSummary" style="display: none;">
+            <h3 class="summary-title">Order Summary</h3>
+
+            <div class="summary-row">
+                <span class="summary-label">Subtotal (Monthly)</span>
+                <span class="summary-value" id="subtotal">₹0</span>
+            </div>
+
+            <div class="summary-row">
+                <span class="summary-label">Security Deposit</span>
+                <span class="summary-value" id="deposit">₹0</span>
+            </div>
+
+            <div class="summary-row">
+                <span class="summary-label">Monthly Rental</span>
+                <span class="summary-value" id="monthlyTotal">₹0</span>
+            </div>
+
+            <div class="summary-row summary-total">
+                <span class="summary-label">Total Amount</span>
+                <span class="summary-value" id="totalPrice">₹0</span>
+            </div>
+
+            <div class="billing-info">
+                <div class="billing-icon">📅</div>
+                <div class="billing-text">
+                    <p><strong>Next billing date:</strong> 5th of every month</p>
+                    <p><strong>Flexible cancellation</strong> anytime</p>
+                </div>
+            </div>
+
+            <button onclick="location.href='checkout.html'" class="checkout-btn" id="checkoutBtn">
+                <span class="btn-icon">🔒</span>
+                Proceed to Checkout
+                <span class="btn-arrow">→</span>
+            </button>
+
+            <button onclick="location.href='products.html'" class="continue-shopping-btn">
+                <span class="btn-icon">🛍️</span>
+                Continue Shopping
+            </button>
+        </div>
+    </div>
+</div>
+
+<!-- Quick Actions Modal -->
+<div class="modal-overlay" id="modalOverlay" style="display: none;">
+    <div class="modal-content">
+        <div class="modal-icon">⚠️</div>
+        <h3 class="modal-title" id="modalTitle">Confirm Action</h3>
+        <p class="modal-text" id="modalBody">Are you sure you want to perform this action?</p>
+        <div class="modal-buttons">
+            <button class="modal-btn cancel" onclick="closeModal()">Cancel</button>
+            <button class="modal-btn confirm" id="modalConfirmBtn" onclick="closeModal()">Confirm</button>
+        </div>
+    </div>
+</div>
+
+<script src="js/cart.js"></script>
+
+</body>
+
+</html>

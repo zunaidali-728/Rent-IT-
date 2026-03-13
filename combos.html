@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Combo Packages - RentIT</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<nav class="navbar">
+    <div class="logo-section">
+        <h2>RentIT</h2>
+    </div>
+    <div class="search-section">
+        <input class="searchBar" placeholder="Search combo packages">
+    </div>
+    <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="combos.html">Combos</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="profile.html">Profile</a></li>
+    </ul>
+</nav>
+
+<div class="combos-container">
+    <div class="combos-header">
+        <h1 class="pageTitle">
+            <span class="combo-icon">🎯</span>
+            Combo Packages
+        </h1>
+        <p class="pageSubtitle">Save big with our curated combo packages for complete home setups</p>
+    </div>
+
+    <div class="combo-stats">
+        <div class="stat-item">
+            <span class="stat-number">5</span>
+            <span class="stat-label">Combo Packages</span>
+        </div>
+        <div class="stat-item">
+            <span class="stat-number">Up to 30%</span>
+            <span class="stat-label">Savings</span>
+        </div>
+        <div class="stat-item">
+            <span class="stat-number">Free</span>
+            <span class="stat-label">Delivery</span>
+        </div>
+    </div>
+
+    <div class="combo-filters">
+        <button class="combo-filter-btn active" data-filter="all">
+            <span class="filter-icon">📦</span>
+            All Combos
+        </button>
+        <button class="combo-filter-btn" data-filter="student">
+            <span class="filter-icon">🎓</span>
+            Student
+        </button>
+        <button class="combo-filter-btn" data-filter="family">
+            <span class="filter-icon">👨‍👩‍👧‍👦</span>
+            Family
+        </button>
+        <button class="combo-filter-btn" data-filter="office">
+            <span class="filter-icon">💼</span>
+            Office
+        </button>
+        <button class="combo-filter-btn" data-filter="apartment">
+            <span class="filter-icon">🏢</span>
+            Apartment
+        </button>
+    </div>
+
+    <div id="comboList" class="comboGrid">
+
+        <!-- Student Starter Combo -->
+        <div class="comboCard" data-category="student">
+            <div class="combo-header">
+                <div class="combo-badge">Student Special</div>
+                <div class="combo-save">Save 25%</div>
+            </div>
+
+            <div class="combo-visual">
+                <div class="combo-main-item">
+                    <div class="combo-item-icon">🛏️</div>
+                    <div class="combo-item-name">Wooden Bed</div>
+                </div>
+                <div class="combo-connector">+</div>
+                <div class="combo-side-items">
+                    <div class="combo-item">
+                        <div class="combo-item-icon">🪑</div>
+                        <div class="combo-item-name">Study Table</div>
+                    </div>
+                    <div class="combo-item">
+                        <div class="combo-item-icon">💺</div>
+                        <div class="combo-item-name">Chair</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="combo-details">
+                <h3>Student Starter Pack</h3>
+                <p class="combo-description">Perfect setup for students - bed, study table, and chair for comfortable studying and sleeping.</p>
+
+                <div class="combo-pricing">
+                    <div class="combo-original-price">₹1,097/month</div>
+                    <div class="combo-discount-price">₹823<span class="price-unit">/month</span></div>
+                    <div class="combo-savings">Save ₹274</div>
+                </div>
+
+                <div class="combo-features">
+                    <div class="feature-item">
+                        <span class="feature-icon">🚚</span>
+                        <span>Free Delivery</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">🔧</span>
+                        <span>Free Assembly</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">📞</span>
+                        <span>24/7 Support</span>
+                    </div>
+                </div>
+
+                <button onclick="addComboToCart('Student Starter Pack', 823)" class="combo-add-btn">
+                    <span class="btn-icon">🛒</span>
+                    Add Combo to Cart
+                </button>
+            </div>
+        </div>
+
+        <!-- Family Living Combo -->
+        <div class="comboCard" data-category="family">
+            <div class="combo-header">
+                <div class="combo-badge">Family Favorite</div>
+                <div class="combo-save">Save 30%</div>
+            </div>
+
+            <div class="combo-visual">
+                <div class="combo-main-item">
+                    <div class="combo-item-icon">🛋️</div>
+                    <div class="combo-item-name">Comfort Sofa</div>
+                </div>
+                <div class="combo-connector">+</div>
+                <div class="combo-side-items">
+                    <div class="combo-item">
+                        <div class="combo-item-icon">🍽️</div>
+                        <div class="combo-item-name">Dining Table</div>
+                    </div>
+                    <div class="combo-item">
+                        <div class="combo-item-icon">🧊</div>
+                        <div class="combo-item-name">Refrigerator</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="combo-details">
+                <h3>Family Living Combo</h3>
+                <p class="combo-description">Complete family setup with sofa for relaxation, dining table for meals, and refrigerator for food storage.</p>
+
+                <div class="combo-pricing">
+                    <div class="combo-original-price">₹2,097/month</div>
+                    <div class="combo-discount-price">₹1,468<span class="price-unit">/month</span></div>
+                    <div class="combo-savings">Save ₹629</div>
+                </div>
+
+                <div class="combo-features">
+                    <div class="feature-item">
+                        <span class="feature-icon">🚚</span>
+                        <span>Free Delivery</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">🔧</span>
+                        <span>Free Assembly</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">📞</span>
+                        <span>24/7 Support</span>
+                    </div>
+                </div>
+
+                <button onclick="addComboToCart('Family Living Combo', 1468)" class="combo-add-btn">
+                    <span class="btn-icon">🛒</span>
+                    Add Combo to Cart
+                </button>
+            </div>
+        </div>
+
+        <!-- Office Setup Combo -->
+        <div class="comboCard" data-category="office">
+            <div class="combo-header">
+                <div class="combo-badge">Work From Home</div>
+                <div class="combo-save">Save 20%</div>
+            </div>
+
+            <div class="combo-visual">
+                <div class="combo-main-item">
+                    <div class="combo-item-icon">💼</div>
+                    <div class="combo-item-name">Office Table</div>
+                </div>
+                <div class="combo-connector">+</div>
+                <div class="combo-side-items">
+                    <div class="combo-item">
+                        <div class="combo-item-icon">💺</div>
+                        <div class="combo-item-name">Office Chair</div>
+                    </div>
+                    <div class="combo-item">
+                        <div class="combo-item-icon">📚</div>
+                        <div class="combo-item-name">Bookshelf</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="combo-details">
+                <h3>Office Setup Combo</h3>
+                <p class="combo-description">Professional workspace with ergonomic table, comfortable chair, and storage bookshelf for productivity.</p>
+
+                <div class="combo-pricing">
+                    <div class="combo-original-price">₹1,247/month</div>
+                    <div class="combo-discount-price">₹998<span class="price-unit">/month</span></div>
+                    <div class="combo-savings">Save ₹249</div>
+                </div>
+
+                <div class="combo-features">
+                    <div class="feature-item">
+                        <span class="feature-icon">🚚</span>
+                        <span>Free Delivery</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">🔧</span>
+                        <span>Free Assembly</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">📞</span>
+                        <span>24/7 Support</span>
+                    </div>
+                </div>
+
+                <button onclick="addComboToCart('Office Setup Combo', 998)" class="combo-add-btn">
+                    <span class="btn-icon">🛒</span>
+                    Add Combo to Cart
+                </button>
+            </div>
+        </div>
+
+        <!-- Apartment Essentials Combo -->
+        <div class="comboCard" data-category="apartment">
+            <div class="combo-header">
+                <div class="combo-badge">Apartment Ready</div>
+                <div class="combo-save">Save 28%</div>
+            </div>
+
+            <div class="combo-visual">
+                <div class="combo-main-item">
+                    <div class="combo-item-icon">🧊</div>
+                    <div class="combo-item-name">Refrigerator</div>
+                </div>
+                <div class="combo-connector">+</div>
+                <div class="combo-side-items">
+                    <div class="combo-item">
+                        <div class="combo-item-icon">❄️</div>
+                        <div class="combo-item-name">Air Conditioner</div>
+                    </div>
+                    <div class="combo-item">
+                        <div class="combo-item-icon">🚪</div>
+                        <div class="combo-item-name">Wardrobe</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="combo-details">
+                <h3>Apartment Essentials</h3>
+                <p class="combo-description">Essential appliances and storage for modern apartment living - fridge, AC, and wardrobe.</p>
+
+                <div class="combo-pricing">
+                    <div class="combo-original-price">₹2,797/month</div>
+                    <div class="combo-discount-price">₹2,017<span class="price-unit">/month</span></div>
+                    <div class="combo-savings">Save ₹780</div>
+                </div>
+
+                <div class="combo-features">
+                    <div class="feature-item">
+                        <span class="feature-icon">🚚</span>
+                        <span>Free Delivery</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">🔧</span>
+                        <span>Free Assembly</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">📞</span>
+                        <span>24/7 Support</span>
+                    </div>
+                </div>
+
+                <button onclick="addComboToCart('Apartment Essentials', 2017)" class="combo-add-btn">
+                    <span class="btn-icon">🛒</span>
+                    Add Combo to Cart
+                </button>
+            </div>
+        </div>
+
+        <!-- Complete Home Combo -->
+        <div class="comboCard featured-combo" data-category="family">
+            <div class="combo-header">
+                <div class="combo-badge featured">Most Popular</div>
+                <div class="combo-save">Save 35%</div>
+            </div>
+
+            <div class="combo-visual">
+                <div class="combo-main-item">
+                    <div class="combo-item-icon">🏠</div>
+                    <div class="combo-item-name">Complete Set</div>
+                </div>
+                <div class="combo-connector">=</div>
+                <div class="combo-side-items complete">
+                    <div class="combo-item">
+                        <div class="combo-item-icon">🛏️</div>
+                        <div class="combo-item-name">Bed</div>
+                    </div>
+                    <div class="combo-item">
+                        <div class="combo-item-icon">🛋️</div>
+                        <div class="combo-item-name">Sofa</div>
+                    </div>
+                    <div class="combo-item">
+                        <div class="combo-item-icon">🍽️</div>
+                        <div class="combo-item-name">Dining</div>
+                    </div>
+                    <div class="combo-item">
+                        <div class="combo-item-icon">🧊</div>
+                        <div class="combo-item-name">Fridge</div>
+                    </div>
+                    <div class="combo-item">
+                        <div class="combo-item-icon">❄️</div>
+                        <div class="combo-item-name">AC</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="combo-details">
+                <h3>Complete Home Package</h3>
+                <p class="combo-description">Everything you need for a fully furnished home - bed, sofa, dining set, refrigerator, and air conditioner.</p>
+
+                <div class="combo-pricing">
+                    <div class="combo-original-price">₹4,693/month</div>
+                    <div class="combo-discount-price">₹3,050<span class="price-unit">/month</span></div>
+                    <div class="combo-savings">Save ₹1,643</div>
+                </div>
+
+                <div class="combo-features">
+                    <div class="feature-item">
+                        <span class="feature-icon">🚚</span>
+                        <span>Free Delivery</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">🔧</span>
+                        <span>Free Assembly</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">📞</span>
+                        <span>24/7 Support</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">🎁</span>
+                        <span>Free Setup</span>
+                    </div>
+                </div>
+
+                <button onclick="addComboToCart('Complete Home Package', 3050)" class="combo-add-btn featured">
+                    <span class="btn-icon">🛒</span>
+                    Add Complete Package
+                </button>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<script src="js/cart.js"></script>
+<script src="js/combos.js"></script>
+
+</body>
+
+</html>

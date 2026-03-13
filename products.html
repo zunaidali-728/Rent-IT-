@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Products</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<nav class="navbar">
+    <div class="logo-section">
+        <h2>RentIT</h2>
+    </div>
+    <div class="search-section">
+        <input class="searchBar" id="searchProduct" placeholder="Search furniture, sofa, fridge, AC, table, wardrobe...">
+    </div>
+    <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="combos.html">Combos</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="profile.html">Profile</a></li>
+    </ul>
+</nav>
+
+<div class="products-container">
+    <div class="products-header">
+        <h1 class="pageTitle">Available Products</h1>
+        <p class="pageSubtitle">Find the perfect furniture and appliances for your home</p>
+    </div>
+
+    <div class="products-filters">
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">
+                <span class="filter-icon">📦</span>
+                All Products
+            </button>
+            <button class="filter-btn" data-filter="furniture">
+                <span class="filter-icon">🪑</span>
+                Furniture
+            </button>
+            <button class="filter-btn" data-filter="appliances">
+                <span class="filter-icon">🔌</span>
+                Appliances
+            </button>
+            <button class="filter-btn" data-filter="study">
+                <span class="filter-icon">📚</span>
+                Study & Office
+            </button>
+        </div>
+        <div class="sort-options">
+            <select id="sortSelect">
+                <option value="name">📝 Sort by Name</option>
+                <option value="price-low">💰 Price: Low to High</option>
+                <option value="price-high">💎 Price: High to Low</option>
+                <option value="rating">⭐ Highest Rated</option>
+            </select>
+        </div>
+    </div>
+
+    <div class="products-stats">
+        <div class="stat-item">
+            <span class="stat-number" id="totalProducts">6</span>
+            <span class="stat-label">Products Available</span>
+        </div>
+        <div class="stat-item">
+            <span class="stat-number" id="filteredCount">6</span>
+            <span class="stat-label">Showing Now</span>
+        </div>
+        <div class="stat-item">
+            <span class="stat-number" id="avgRating">4.6</span>
+            <span class="stat-label">Average Rating</span>
+        </div>
+    </div>
+
+    <div id="productList" class="productGrid">
+
+        <div class="productCard" data-category="furniture" data-price="399" data-rating="4.5">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1582582494700-5e9cfa02d9b7" alt="Wooden Bed">
+                <div class="product-overlay">
+                    <button class="quick-view-btn" onclick="quickView('Wooden Bed')">
+                        <span class="btn-icon">👁️</span>
+                        Quick View
+                    </button>
+                    <button class="wishlist-btn" onclick="toggleWishlist('Wooden Bed')">
+                        <span class="btn-icon">❤️</span>
+                    </button>
+                </div>
+                <div class="product-badge">Popular</div>
+            </div>
+            <div class="product-info">
+                <h3>Wooden Bed</h3>
+                <div class="product-rating">
+                    <span class="stars">⭐⭐⭐⭐⭐</span>
+                    <span class="rating-text">(4.5)</span>
+                </div>
+                <p class="product-price">₹399<span class="price-unit">/month</span></p>
+                <div class="product-features">
+                    <span class="feature-tag">King Size</span>
+                    <span class="feature-tag">Storage</span>
+                </div>
+                <button onclick="addCart('Wooden Bed',399)" class="add-to-cart-btn">
+                    <span class="btn-icon">🛒</span>
+                    Add To Cart
+                </button>
+            </div>
+        </div>
+
+        <div class="productCard" data-category="furniture" data-price="499" data-rating="4.7">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1583847268964-b28dc8f51f92" alt="Comfort Sofa">
+                <div class="product-overlay">
+                    <button class="quick-view-btn" onclick="quickView('Comfort Sofa')">
+                        <span class="btn-icon">👁️</span>
+                        Quick View
+                    </button>
+                    <button class="wishlist-btn" onclick="toggleWishlist('Comfort Sofa')">
+                        <span class="btn-icon">❤️</span>
+                    </button>
+                </div>
+                <div class="product-badge">Bestseller</div>
+            </div>
+            <div class="product-info">
+                <h3>Comfort Sofa</h3>
+                <div class="product-rating">
+                    <span class="stars">⭐⭐⭐⭐⭐</span>
+                    <span class="rating-text">(4.7)</span>
+                </div>
+                <p class="product-price">₹499<span class="price-unit">/month</span></p>
+                <div class="product-features">
+                    <span class="feature-tag">3 Seater</span>
+                    <span class="feature-tag">Recliner</span>
+                </div>
+                <button onclick="addCart('Comfort Sofa',499)" class="add-to-cart-btn">
+                    <span class="btn-icon">🛒</span>
+                    Add To Cart
+                </button>
+            </div>
+        </div>
+
+        <div class="productCard" data-category="study" data-price="199" data-rating="4.3">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952" alt="Study Table">
+                <div class="product-overlay">
+                    <button class="quick-view-btn" onclick="quickView('Study Table')">
+                        <span class="btn-icon">👁️</span>
+                        Quick View
+                    </button>
+                    <button class="wishlist-btn" onclick="toggleWishlist('Study Table')">
+                        <span class="btn-icon">❤️</span>
+                    </button>
+                </div>
+            </div>
+            <div class="product-info">
+                <h3>Study Table</h3>
+                <div class="product-rating">
+                    <span class="stars">⭐⭐⭐⭐⭐</span>
+                    <span class="rating-text">(4.3)</span>
+                </div>
+                <p class="product-price">₹199<span class="price-unit">/month</span></p>
+                <div class="product-features">
+                    <span class="feature-tag">Adjustable</span>
+                    <span class="feature-tag">Drawer</span>
+                </div>
+                <button onclick="addCart('Study Table',199)" class="add-to-cart-btn">
+                    <span class="btn-icon">🛒</span>
+                    Add To Cart
+                </button>
+            </div>
+        </div>
+
+        <div class="productCard" data-category="appliances" data-price="899" data-rating="4.6">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1580910051074-3eb694886505" alt="Refrigerator">
+                <div class="product-overlay">
+                    <button class="quick-view-btn" onclick="quickView('Refrigerator')">
+                        <span class="btn-icon">👁️</span>
+                        Quick View
+                    </button>
+                    <button class="wishlist-btn" onclick="toggleWishlist('Refrigerator')">
+                        <span class="btn-icon">❤️</span>
+                    </button>
+                </div>
+                <div class="product-badge">Energy Efficient</div>
+            </div>
+            <div class="product-info">
+                <h3>Refrigerator</h3>
+                <div class="product-rating">
+                    <span class="stars">⭐⭐⭐⭐⭐</span>
+                    <span class="rating-text">(4.6)</span>
+                </div>
+                <p class="product-price">₹899<span class="price-unit">/month</span></p>
+                <div class="product-features">
+                    <span class="feature-tag">250L</span>
+                    <span class="feature-tag">Frost Free</span>
+                </div>
+                <button onclick="addCart('Refrigerator',899)" class="add-to-cart-btn">
+                    <span class="btn-icon">🛒</span>
+                    Add To Cart
+                </button>
+            </div>
+        </div>
+
+        <div class="productCard" data-category="appliances" data-price="1299" data-rating="4.8">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952" alt="Air Conditioner">
+                <div class="product-overlay">
+                    <button class="quick-view-btn" onclick="quickView('Air Conditioner')">
+                        <span class="btn-icon">👁️</span>
+                        Quick View
+                    </button>
+                    <button class="wishlist-btn" onclick="toggleWishlist('Air Conditioner')">
+                        <span class="btn-icon">❤️</span>
+                    </button>
+                </div>
+                <div class="product-badge">Premium</div>
+            </div>
+            <div class="product-info">
+                <h3>Air Conditioner</h3>
+                <div class="product-rating">
+                    <span class="stars">⭐⭐⭐⭐⭐</span>
+                    <span class="rating-text">(4.8)</span>
+                </div>
+                <p class="product-price">₹1,299<span class="price-unit">/month</span></p>
+                <div class="product-features">
+                    <span class="feature-tag">1.5 Ton</span>
+                    <span class="feature-tag">Inverter</span>
+                </div>
+                <button onclick="addCart('Air Conditioner',1299)" class="add-to-cart-btn">
+                    <span class="btn-icon">🛒</span>
+                    Add To Cart
+                </button>
+            </div>
+        </div>
+
+        <div class="productCard" data-category="furniture" data-price="699" data-rating="4.4">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7" alt="Dining Table">
+                <div class="product-overlay">
+                    <button class="quick-view-btn" onclick="quickView('Dining Table')">
+                        <span class="btn-icon">👁️</span>
+                        Quick View
+                    </button>
+                    <button class="wishlist-btn" onclick="toggleWishlist('Dining Table')">
+                        <span class="btn-icon">❤️</span>
+                    </button>
+                </div>
+            </div>
+            <div class="product-info">
+                <h3>Dining Table</h3>
+                <div class="product-rating">
+                    <span class="stars">⭐⭐⭐⭐⭐</span>
+                    <span class="rating-text">(4.4)</span>
+                </div>
+                <p class="product-price">₹699<span class="price-unit">/month</span></p>
+                <div class="product-features">
+                    <span class="feature-tag">6 Seater</span>
+                    <span class="feature-tag">Extendable</span>
+                </div>
+                <button onclick="addCart('Dining Table',699)" class="add-to-cart-btn">
+                    <span class="btn-icon">🛒</span>
+                    Add To Cart
+                </button>
+            </div>
+        </div>
+
+        <div class="productCard" data-category="furniture" data-price="599" data-rating="4.2">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc" alt="Wardrobe">
+                <div class="product-overlay">
+                    <button class="quick-view-btn" onclick="quickView('Wardrobe')">
+                        <span class="btn-icon">👁️</span>
+                        Quick View
+                    </button>
+                    <button class="wishlist-btn" onclick="toggleWishlist('Wardrobe')">
+                        <span class="btn-icon">❤️</span>
+                    </button>
+                </div>
+            </div>
+            <div class="product-info">
+                <h3>Wardrobe</h3>
+                <div class="product-rating">
+                    <span class="stars">⭐⭐⭐⭐⭐</span>
+                    <span class="rating-text">(4.2)</span>
+                </div>
+                <p class="product-price">₹599<span class="price-unit">/month</span></p>
+                <div class="product-features">
+                    <span class="feature-tag">3 Door</span>
+                    <span class="feature-tag">Mirror</span>
+                </div>
+                <button onclick="addCart('Wardrobe',599)" class="add-to-cart-btn">
+                    <span class="btn-icon">🛒</span>
+                    Add To Cart
+                </button>
+            </div>
+        </div>
+
+        <div class="productCard" data-category="study" data-price="349" data-rating="4.5">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7" alt="Office Table">
+                <div class="product-overlay">
+                    <button class="quick-view-btn" onclick="quickView('Office Table')">
+                        <span class="btn-icon">👁️</span>
+                        Quick View
+                    </button>
+                    <button class="wishlist-btn" onclick="toggleWishlist('Office Table')">
+                        <span class="btn-icon">❤️</span>
+                    </button>
+                </div>
+                <div class="product-badge">Office Ready</div>
+            </div>
+            <div class="product-info">
+                <h3>Office Table</h3>
+                <div class="product-rating">
+                    <span class="stars">⭐⭐⭐⭐⭐</span>
+                    <span class="rating-text">(4.5)</span>
+                </div>
+                <p class="product-price">₹349<span class="price-unit">/month</span></p>
+                <div class="product-features">
+                    <span class="feature-tag">L-Shaped</span>
+                    <span class="feature-tag">Storage</span>
+                </div>
+                <button onclick="addCart('Office Table',349)" class="add-to-cart-btn">
+                    <span class="btn-icon">🛒</span>
+                    Add To Cart
+                </button>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<script src="js/cart.js"></script>
+
+</body>
+
+</html>

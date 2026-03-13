@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Profile - RentIT</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+    <div class="logo-section">
+        <h2>RentIT</h2>
+    </div>
+    <div class="search-section">
+        <input class="searchBar" placeholder="Search furniture, sofa, fridge">
+    </div>
+    <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="combos.html">Combos</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="profile.html">Profile</a></li>
+    </ul>
+</nav>
+
+<div class="profile-container">
+<div class="profile-header">
+<h1>My Profile</h1>
+<p>Manage your account details and preferences</p>
+</div>
+
+<div class="profile-content">
+<div class="profile-sidebar">
+<div class="profile-nav">
+<button class="profile-nav-btn active" data-section="overview">Overview</button>
+<button class="profile-nav-btn" data-section="edit">Edit Profile</button>
+<button class="profile-nav-btn" data-section="address">Address</button>
+<button class="profile-nav-btn" data-section="orders">Order History</button>
+</div>
+</div>
+
+<div class="profile-main">
+<div class="profile-section active" id="overview">
+<div class="profile-card">
+<div class="profile-avatar">
+<div class="avatar-circle">👤</div>
+<h3>Md Zunaid Ali</h3>
+<p>Premium Member</p>
+</div>
+<div class="profile-stats">
+<div class="stat-item">
+<h4>12</h4>
+<p>Active Rentals</p>
+</div>
+<div class="stat-item">
+<h4>₹2,450</h4>
+<p>Monthly Spend</p>
+</div>
+<div class="stat-item">
+<h4>98%</h4>
+<p>On-time Payments</p>
+</div>
+</div>
+</div>
+
+<div class="progress-section">
+<h3>Rental Progress</h3>
+<div class="progress-bar">
+<div class="progress-fill" style="width: 75%"></div>
+</div>
+<p>75% of your monthly rental period completed</p>
+</div>
+</div>
+
+<div class="profile-section" id="edit">
+<div class="profile-card">
+<h3>Edit Profile Information</h3>
+<form class="profile-form">
+<div class="form-group">
+<label for="firstName">First Name</label>
+<input type="text" id="firstName" value="John" required>
+</div>
+<div class="form-group">
+<label for="lastName">Last Name</label>
+<input type="text" id="lastName" value="Doe" required>
+</div>
+<div class="form-group">
+<label for="email">Email</label>
+<input type="email" id="email" value="john.doe@example.com" required>
+</div>
+<div class="form-group">
+<label for="phone">Phone Number</label>
+<input type="tel" id="phone" value="+91 9876543210" required>
+</div>
+<div class="form-group">
+<label for="dob">Date of Birth</label>
+<input type="date" id="dob" value="1990-01-01">
+</div>
+<button type="submit" class="save-btn">Save Changes</button>
+</form>
+</div>
+</div>
+
+<div class="profile-section" id="address">
+<div class="profile-card">
+<h3>Delivery Address</h3>
+<form class="address-form">
+<div class="form-group">
+<label for="addressLine1">Address Line 1</label>
+<input type="text" id="addressLine1" placeholder="Street address" required>
+</div>
+<div class="form-group">
+<label for="addressLine2">Address Line 2</label>
+<input type="text" id="addressLine2" placeholder="Apartment, suite, etc.">
+</div>
+<div class="form-row">
+<div class="form-group">
+<label for="city">City</label>
+<input type="text" id="city" placeholder="City" required>
+</div>
+<div class="form-group">
+<label for="state">State</label>
+<input type="text" id="state" placeholder="State" required>
+</div>
+</div>
+<div class="form-row">
+<div class="form-group">
+<label for="pincode">Pincode</label>
+<input type="text" id="pincode" placeholder="Pincode" required>
+</div>
+<div class="form-group">
+<label for="country">Country</label>
+<input type="text" id="country" value="India" required>
+</div>
+</div>
+<button type="submit" class="save-btn">Update Address</button>
+</form>
+</div>
+</div>
+
+<div class="profile-section" id="orders">
+<div class="profile-card">
+<h3>Order History</h3>
+<div class="order-list">
+<div class="order-item">
+<div class="order-header">
+<h4>Order #12345</h4>
+<span class="order-status active">Active</span>
+</div>
+<div class="order-details">
+<p>Wooden Bed, Comfort Sofa</p>
+<p>Total: ₹1,099/month</p>
+<p>Next billing: 5th Dec 2026</p>
+</div>
+</div>
+<div class="order-item">
+<div class="order-header">
+<h4>Order #12344</h4>
+<span class="order-status completed">Completed</span>
+</div>
+<div class="order-details">
+<p>Study Table</p>
+<p>Total: ₹199/month</p>
+<p>Returned on: 15th Nov 2026</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<script src="js/script.js"></script>
+<script src="js/profile.js"></script>
+
+</body>
+</html>

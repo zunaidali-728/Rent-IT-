@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Checkout - RentIT</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<nav class="navbar">
+    <div class="logo-section">
+        <h2>RentIT</h2>
+    </div>
+    <div class="search-section">
+        <input class="searchBar" placeholder="Search furniture, sofa, fridge">
+    </div>
+    <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="combos.html">Combos</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="profile.html">Profile</a></li>
+    </ul>
+</nav>
+
+<div class="checkout-container">
+
+<div class="checkout-header">
+<h1 class="checkout-title">Secure Checkout</h1>
+<p class="checkout-subtitle">Complete your rental order</p>
+</div>
+
+<div class="checkout-content">
+
+<div class="order-summary">
+<div class="summary-header">
+<h2>Order Summary</h2>
+<div class="summary-icon">🛒</div>
+</div>
+
+<div id="cartItems" class="cart-items"></div>
+
+<div class="summary-total">
+<div class="total-row">
+<span>Subtotal:</span>
+<span id="subtotal">₹0</span>
+</div>
+<div class="total-row">
+<span>Security Deposit:</span>
+<span id="deposit">₹0</span>
+</div>
+<div class="total-row final-total">
+<span>Total Amount:</span>
+<span id="checkoutTotal">₹0</span>
+</div>
+</div>
+
+<div class="billing-cycle">
+<p>📅 Next billing date: <strong>5th of every month</strong></p>
+<p>🔄 Monthly subscription with flexible cancellation</p>
+</div>
+</div>
+
+<div class="payment-section">
+<div class="payment-header">
+<h2>Select Payment Method</h2>
+<div class="payment-icon">💳</div>
+</div>
+
+<div class="payment-methods">
+<div class="payment-method" data-method="upi">
+<div class="method-icon">📱</div>
+<div class="method-details">
+<h3>UPI</h3>
+<p>Pay using UPI apps like Paytm, PhonePe, Google Pay</p>
+</div>
+<div class="method-radio"></div>
+</div>
+
+<div class="payment-method" data-method="gpay">
+<div class="method-icon">🎯</div>
+<div class="method-details">
+<h3>Google Pay</h3>
+<p>Fast and secure payments with Google Pay</p>
+</div>
+<div class="method-radio"></div>
+</div>
+
+<div class="payment-method" data-method="phonepe">
+<div class="method-icon">💜</div>
+<div class="method-details">
+<h3>PhonePe</h3>
+<p>India's most loved payments app</p>
+</div>
+<div class="method-radio"></div>
+</div>
+
+<div class="payment-method" data-method="paytm">
+<div class="method-icon">💙</div>
+<div class="method-details">
+<h3>Paytm</h3>
+<p>Paytm Wallet & UPI payments</p>
+</div>
+<div class="method-radio"></div>
+</div>
+</div>
+
+<div class="payment-actions">
+<button class="pay-now-btn" id="payNowBtn" disabled>
+<span class="btn-text">Complete Payment</span>
+<span class="btn-icon">🔒</span>
+</button>
+
+<div class="security-notice">
+<div class="security-icon">🔐</div>
+<p>Your payment is secured with 256-bit SSL encryption</p>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+
+<script src="js/cart.js"></script>
+<script src="js/checkout.js"></script>
+
+</body>
+
+</html>
